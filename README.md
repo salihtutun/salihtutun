@@ -6,6 +6,8 @@ I build agentic AI for **Human Topology** — maps of how people think, decide, 
 
 🌐 [Cobsmind](https://cobsmind.com/en/) · [Personal site](https://salihtutun.github.io) · [Olin faculty page](https://olin.washu.edu/faculty/salih-tutun) · ✉️ salihtutun@wustl.edu
 
+**[Follow me on GitHub →](https://github.com/salihtutun)** · teaching labs, NEPAR research, and open course materials.
+
 ---
 
 ## Press & recognition
