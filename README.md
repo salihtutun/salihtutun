@@ -1,14 +1,27 @@
 # Hi, I'm Salih Tutun, PhD 👋
 
-**AI Systems Engineer** at Cobsmind · **Professor** at [Washington University in St. Louis](https://wustl.edu) (Olin Business School)
+**AI Systems Engineer** at [Cobsmind](https://cobsmind.com/en/) · **Professor** at [Washington University in St. Louis](https://wustl.edu) (Olin Business School)
 
-I work on agentic AI, explainable / networked pattern recognition (**NEPAR**), and teaching AI systems engineering for business.
+I build agentic AI for **Human Topology** — maps of how people think, decide, and work together — and teach AI systems engineering for business.
 
-🌐 [Personal site](https://salihtutun.github.io) · ✉️ salihtutun@wustl.edu · 🔗 [Google Sites](https://sites.google.com/binghamton.edu/salihtutun)
+🌐 [Cobsmind](https://cobsmind.com/en/) · [Personal site](https://salihtutun.github.io) · ✉️ salihtutun@wustl.edu
 
 ---
 
-## Featured projects
+## Cobsmind — Human Topology with AI
+
+[**Cobsmind AI LLC**](https://cobsmind.com/en/) builds evidence-linked maps of how a person thinks, decides, and collaborates. Behavioural tasks + questionnaires → multi-agent AI → a topology where every point cites its evidence.
+
+| | |
+|---|---|
+| **Product live** | [**KAEN**](https://cobsmind.com/en/kaen.html) — 14 modules, English & Turkish |
+| **Principles** | Evidence first · people decide · not a diagnosis · honest comparisons |
+| **Next areas** | Occupational health & safety · customer loyalty · education · leadership |
+| **Contact** | [admin@cobsmind.com](mailto:admin@cobsmind.com) |
+
+---
+
+## Featured open work
 
 | Project | What it is |
 |---|---|
@@ -21,11 +34,11 @@ I work on agentic AI, explainable / networked pattern recognition (**NEPAR**), a
 | [**ABM for Terrorism**](https://github.com/salihtutun/Agent-Based-Modeling-ABM--for-Terrorism) | Agent-based model of attack tactics (validated on Iraq data) |
 | [**Multi-Agent RL × GenAI for Business**](https://github.com/salihtutun/Multi-Agent-Deep-Reinforcement-Learning-Meets-GenAI-for-Business) | Multi-agent deep RL meeting generative AI |
 
-### Private platforms (selected)
+### Cobsmind platforms (private)
 
 | Project | What it is |
 |---|---|
-| **KAEN Platform** | Primary agentic AI / DPO system workspace |
+| **KAEN Platform** | Product system behind [KAEN](https://cobsmind.com/en/kaen.html) — agentic Human Topology maps |
 | **Goodly Platform** | Visibility platform monorepo (dashboard + STL pilot) |
 | **MARVEL Framework** | Research framework for MARVEL |
 
@@ -40,12 +53,13 @@ I work on agentic AI, explainable / networked pattern recognition (**NEPAR**), a
 
 ---
 
-## Profile map
+## On this profile
 
 ```text
-Public teaching & research  →  pinned repos below
-Personal website            →  salihtutun.github.io
-Experiment / draft repos    →  archived (kept for history, hidden from active list)
+Company product          →  cobsmind.com  ·  KAEN
+Public teaching/research →  pinned repos below
+Faculty website          →  salihtutun.github.io
+Draft / experiment repos →  archived (history kept)
 ```
 
-Thanks for visiting — feel free to open an issue on any public repo if you’d like to collaborate.
+Open an issue on any public repo if you’d like to collaborate — or write Cobsmind at [admin@cobsmind.com](mailto:admin@cobsmind.com).
