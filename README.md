@@ -4,9 +4,11 @@
 
 I build agentic AI for **Human Topology** — maps of how people think, decide, and work together — and teach AI systems engineering for business. My research on **NEPAR** (Networked Pattern Recognition) and explainable AI for mental health has been covered widely in the press.
 
-🌐 [Cobsmind](https://cobsmind.com/en/) · [Personal site](https://salihtutun.github.io) · [Olin faculty page](https://olin.washu.edu/faculty/salih-tutun) · ✉️ salihtutun@wustl.edu
+🌐 [Personal site](https://salihtutun.github.io/) · [Cobsmind](https://cobsmind.com/en/) · [Olin faculty page](https://olin.washu.edu/faculty/salih-tutun) · ✉️ salihtutun@wustl.edu
 
-**[Follow me on GitHub →](https://github.com/salihtutun)** · teaching labs, NEPAR research, and open course materials.
+**Follow for full details**
+- [Google Scholar — papers & citations](https://scholar.google.com/citations?user=cSKOvI4AAAAJ&hl=en)
+- [GitHub @salihtutun — code, courses & labs](https://github.com/salihtutun)
 
 ---
 
